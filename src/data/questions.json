@@ -1,0 +1,103 @@
+[
+  {
+    "id": "q001",
+    "level": 1,
+    "prompt": "Quel chêne porte des glands pédonculés (avec un long pédoncule) ?",
+    "choices": [
+      { "id": "a", "text": "Quercus petraea" },
+      { "id": "b", "text": "Quercus robur" },
+      { "id": "c", "text": "Fagus sylvatica" },
+      { "id": "d", "text": "Carpinus betulus" }
+    ],
+    "answerId": "b",
+    "explain": "Q. robur a des glands portés par un long pédoncule ; Q. petraea a des glands plutôt sessiles.",
+    "speciesUrl": "https://naturovae.fr"
+  },
+  {
+    "id": "q002",
+    "level": 1,
+    "prompt": "Quel indice est le plus utile en hiver pour identifier un arbre sans feuilles ?",
+    "choices": [
+      { "id": "a", "text": "Couleur des fleurs" },
+      { "id": "b", "text": "Nombre de pétales" },
+      { "id": "c", "text": "Bourgeons + écorce" },
+      { "id": "d", "text": "Teneur en chlorophylle" }
+    ],
+    "answerId": "c",
+    "explain": "En hiver, la morphologie des bourgeons et l’aspect de l’écorce sont souvent discriminants.",
+    "speciesUrl": "https://naturovae.fr"
+  },
+  {
+    "id": "q003",
+    "level": 1,
+    "prompt": "Acer campestre se reconnaît souvent par…",
+    "choices": [
+      { "id": "a", "text": "Feuilles très grandes et lobes pointus" },
+      { "id": "b", "text": "Feuilles petites, lobes arrondis, samares très ouvertes" },
+      { "id": "c", "text": "Feuilles composées" },
+      { "id": "d", "text": "Aiguilles persistantes" }
+    ],
+    "answerId": "b",
+    "explain": "L’érable champêtre a des feuilles plus petites à lobes arrondis et des samares souvent très écartées.",
+    "speciesUrl": "https://naturovae.fr"
+  }
+,
+{
+  "id": "q101",
+  "level": 2,
+  "prompt": "Pour trancher Quercus robur vs Quercus petraea, l’indice le plus fiable est…",
+  "choices": [
+    { "id": "a", "text": "Glands : pédonculés vs sessiles" },
+    { "id": "b", "text": "Aiguilles persistantes" },
+    { "id": "c", "text": "Fruits en samares" },
+    { "id": "d", "text": "Fleurs bleues" }
+  ],
+  "answerId": "a",
+  "explain": "Q. robur : glands pédonculés ; Q. petraea : glands sessiles (souvent long pétiole foliaire).",
+  "speciesUrl": "https://naturovae.fr",
+  "tags": ["confusion"]
+
+},
+{
+  "id": "q102",
+  "level": 2,
+  "prompt": "Entre Acer platanoides et Acer pseudoplatanus, quel indice est très souvent discriminant ?",
+  "choices": [
+    { "id": "a", "text": "Latex blanchâtre au pétiole cassé" },
+    { "id": "b", "text": "Aiguilles" },
+    { "id": "c", "text": "Fleur en capitule" },
+    { "id": "d", "text": "Épines longues" }
+  ],
+  "answerId": "a",
+  "explain": "A. platanoides peut présenter un latex blanchâtre au pétiole cassé. On utilise aussi les samares et les sinus foliaires.",
+  "speciesUrl": "https://naturovae.fr"
+},
+{
+  "id": "q201",
+  "level": 3,
+  "prompt": "Un arbre plutôt hygrophile (sols frais à humides) parmi cette liste est…",
+  "choices": [
+    { "id": "a", "text": "Aulne glutineux" },
+    { "id": "b", "text": "Pin sylvestre" },
+    { "id": "c", "text": "Chêne pubescent" },
+    { "id": "d", "text": "Genévrier commun" }
+  ],
+  "answerId": "a",
+  "explain": "L’aulne glutineux est typique des ripisylves, sols engorgés, bords de cours d’eau.",
+  "speciesUrl": "https://naturovae.fr"
+},
+{
+  "id": "q202",
+  "level": 3,
+  "prompt": "Quel couple 'lumière / strate' est le plus cohérent pour une essence de ripisylve ?",
+  "choices": [
+    { "id": "a", "text": "Lumière élevée / bord d’eau" },
+    { "id": "b", "text": "Ombre stricte / dune sèche" },
+    { "id": "c", "text": "Milieu salé / forêt de montagne" },
+    { "id": "d", "text": "Désert / sous-bois humide" }
+  ],
+  "answerId": "a",
+  "explain": "Les ripisylves sont souvent en dynamique de lisière, fortes variations de lumière et humidité, bord d’eau.",
+  "speciesUrl": "https://naturovae.fr"
+}
+]
